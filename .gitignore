@@ -1,0 +1,55 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+
+# Reports
+allure-results/
+allure-report/
+reports/
+report/
+test-results/
+
+# Screenshots & Videos
+screenshots/
+videos/
+
+# Coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Appium
+appium.log
+
+# WebdriverIO cache
+.wdio/
+
+# Playwright cache (if present)
+.playwright/
+
+# Package lock (optional)
+# package-lock.json
+
+# Android apps
+*.apk
+*.aab
